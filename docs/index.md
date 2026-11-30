@@ -116,6 +116,7 @@ flowchart TB
 | change something and deploy it | [Deploy a change](how-to/deploy.md) |
 | check or manage the platform from my terminal | [Use the CLI](how-to/use-the-cli.md) |
 | run an app on the cluster | [Build an app](https://jurrebuunk.github.io/hgd1-k8s/how-to/build-an-app/) (Kubernetes docs) |
+| see what I need to maintain | [Host services](reference/host-services.md), [Hosted applications](https://jurrebuunk.github.io/hgd1-k8s/reference/hosted-applications/) (Kubernetes docs) |
 | check that everything is healthy | [Health check](operate/index.md) |
 | reboot or service a host | [Host maintenance](operate/host-maintenance.md) |
 | fix something that's broken | [Troubleshooting](operate/troubleshooting.md) |

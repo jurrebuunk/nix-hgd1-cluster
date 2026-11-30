@@ -61,6 +61,7 @@ nav = [
     "reference/addresses.md",
     "reference/firewall.md",
     "reference/inventory.md",
+    "reference/host-services.md",
     "reference/repositories.md",
     "reference/files.md",
     "reference/credentials.md",
